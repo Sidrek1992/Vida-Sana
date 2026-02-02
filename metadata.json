@@ -1,0 +1,7 @@
+{
+  "name": "Sano & Real",
+  "description": "Una plataforma integral para eliminar ultraprocesados y harinas refinadas de tu dieta, con escáner de etiquetas por IA, recetas saludables y guía educativa.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
